@@ -1,0 +1,23 @@
+{
+  "break": 100,
+  "mutantes": [
+    {
+      "nome": "informar um mês depois",
+      "arquivo": "src/nfse_simples_janeiro_api/core/regra.py",
+      "de": "date(2027, 1, 1)",
+      "para": "date(2027, 2, 1)"
+    },
+    {
+      "nome": "cobrar um mês antes",
+      "arquivo": "src/nfse_simples_janeiro_api/core/regra.py",
+      "de": "date(2027, 3, 1)",
+      "para": "date(2027, 2, 1)"
+    },
+    {
+      "nome": "trocar situação de janeiro",
+      "arquivo": "src/nfse_simples_janeiro_api/core/regra.py",
+      "de": "\"informar-sem-cobrar\"",
+      "para": "\"informar-e-cobrar\""
+    }
+  ]
+}

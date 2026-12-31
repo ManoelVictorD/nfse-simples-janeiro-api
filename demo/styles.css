@@ -1,0 +1,31 @@
+/* Identidade propria: papel #f4f1e6, tinta #1f2a1c, primaria #14532d. */
+:root {
+  --papel: #f4f1e6;
+  --tinta: #1f2a1c;
+  --primaria: #14532d;
+  --secundaria: #7c2d12;
+  --cartao: #ffffff;
+  --linha: #d8d2c4;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papel); color: var(--tinta);
+  font-family: Georgia, "Times New Roman", serif; line-height: 1.55; }
+header { background: var(--primaria); color: var(--cartao); padding: 2.5rem 1rem; }
+header > *, main, footer { max-width: 62rem; margin-left: auto; margin-right: auto; }
+main { padding: 1.5rem 1rem 2.5rem; display: grid; gap: 1rem; }
+h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.12; }
+.selo { font-family: monospace; border: 2px dashed var(--cartao);
+  display: inline-block; padding: 0.4rem 0.8rem; border-radius: 8px; }
+form { display: grid; gap: 1rem; background: var(--cartao);
+  border: 1px solid var(--linha); border-radius: 14px; padding: 1.5rem; }
+label { display: grid; gap: 0.4rem; font-weight: 700; }
+select, input { min-height: 44px; padding: 0.5rem; font: inherit;
+  border: 2px solid var(--linha); border-radius: 8px; width: 100%; }
+button { min-height: 44px; padding: 0.6rem 1.2rem; font: inherit; font-weight: 700;
+  background: var(--primaria); color: var(--cartao); border: none; border-radius: 8px; cursor: pointer; }
+#resultado { background: var(--cartao); border-left: 8px solid var(--secundaria);
+  border-radius: 8px; padding: 1rem 1.5rem; }
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 0; background: var(--cartao); padding: 0.6rem 1rem; }
+:focus-visible { outline: 3px solid var(--secundaria); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none; } }

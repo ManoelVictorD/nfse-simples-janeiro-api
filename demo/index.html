@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFS-e Simples Janeiro API</title>
+<meta name="description" content="API livre de obrigação da NFS-e do Simples Nacional em janeiro de 2027: regime, documento, serviço e data entram, sai se precisa informar IBS e CBS, se já há cobrança, a norma, a fonte é o alerta de calendário, separando obrigação acessória de cobrança. CBS adiada para março de 2027 pelo STF, NFS-e do Simples informando IBS e CBS desde 01/01/2027 pelo Ato Conjunto RFB/CGIBS nº 7/2026.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip-link" href="#conteúdo">Pular para o conteúdo</a>
+<header>
+  <p class="selo">NFS-e Simples Janeiro API · APIs · conferido em 31/12/2026</p>
+  <h1>A cobrança da CBS foi para março, mas o campo IBS/CBS na NFS-e do Simples vence em 1º de janeiro, feriado, com emissão automática rodando sozinha.</h1>
+  <p>O STF homologou em 21/12/2026 o adiamento da cobrança de CBS, IBS e Imposto Seletivo para 01/03/2027, mas a NFS-e da maior parte dos serviços do Simples Nacional passa a informar IBS e CBS em 01/01/2027 pelo Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026, inclusive em emissão automática nos feriados de 1º e 2 de janeiro (STF via análises de 21 e 22/12/2026; Conta Azul, atualizado em 22/12/2026).</p>
+</header>
+<main id="conteúdo">
+
+    <form id="formulario">
+      <label>Regime
+        <select id="regime"><option value="simples">Simples Nacional</option><option value="mei">MEI</option><option value="lucro-presumido">Lucro presumido</option><option value="lucro-real">Lucro real</option></select>
+      </label>
+      <label>Documento
+        <select id="documento"><option value="nfse">NFS-e</option><option value="nfe">NF-e</option><option value="nfce">NFC-e</option><option value="cte">CT-e</option></select>
+      </label>
+      <label>Data de emissão <input id="data" type="date" value="2027-01-01" required></label>
+      <button type="submit">Consultar obrigação</button>
+    </form>
+    <section id="resultado" aria-live="polite"><p>Exemplo: NFS-e do Simples em 01/01/2027 informa IBS e CBS, sem cobrança até 01/03/2027.</p></section>
+    <h2>Calendário</h2>
+    <ol>
+      <li>11/11/2026: Ato Conjunto RFB/CGIBS nº 7/2026.</li>
+      <li>21/12/2026: STF homologa adiamento da cobrança para 01/03/2027.</li>
+      <li>01/01/2027: NFS-e do Simples informa IBS e CBS, inclusive no feriado.</li>
+      <li>01/03/2027: começa a cobrança.</li>
+    </ol>
+  <h2>Fontes e validade</h2>
+  <p>Recorte conferido em 31/12/2026, válido até 31/03/2027. Código, API e testes em https://github.com/ManoelVictorD/nfse-simples-janeiro-api. Ferramenta educativa, sem vínculo com órgão público ou empresa citada.</p>
+</main>
+<footer><p>NFS-e Simples Janeiro API, projeto aberto de Manoel Victor Duarte, licença MIT.</p></footer>
+<script src="./app.js"></script>
+</body>
+</html>

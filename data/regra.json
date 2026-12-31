@@ -1,0 +1,27 @@
+{
+  "atualizado_em": "2026-12-31",
+  "versao_dados": "2026.12.31",
+  "natureza": "obrigação acessória separada da cobrança, recorte datado",
+  "fontes": [
+    {
+      "id": "ato-conjunto-7",
+      "nome": "Ato Conjunto RFB/CGIBS nº 7/2026",
+      "fonte": "NFS-e do Simples informa IBS e CBS desde 01/01/2027",
+      "data_fonte": "2026-11-11",
+      "data_conferencia": "2026-12-31"
+    },
+    {
+      "id": "stf-adiamento",
+      "nome": "STF, adiamento homologado",
+      "fonte": "Cobrança de CBS, IBS e Imposto Seletivo para 01/03/2027",
+      "data_fonte": "2026-12-21",
+      "data_conferencia": "2026-12-31"
+    }
+  ],
+  "regra": {
+    "informar_desde": "2027-01-01",
+    "cobrar_desde": "2027-03-01",
+    "regime": "simples",
+    "documento": "nfse"
+  }
+}
