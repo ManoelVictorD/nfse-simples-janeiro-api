@@ -1,4 +1,4 @@
-name: Erro de alíquota ou de regra
+name: Erro de regra ou de comportamento
 description: Resultado divergente da norma da CBS e do IBS ou defeito da API
 title: "[erro] "
 labels: [bug]

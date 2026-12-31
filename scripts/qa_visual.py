@@ -48,7 +48,9 @@ def main() -> int:
     with sync_playwright() as playwright:
         executavel = os.environ.get("QA_CHROMIUM_PATH")
         navegador = playwright.chromium.launch(executable_path=executavel or None)
-        pagina = navegador.new_page()
+        # bypass_csp apenas para o axe injetar no teste; a CSP da demo nao muda
+        contexto = navegador.new_context(bypass_csp=True)
+        pagina = contexto.new_page()
         erros_console: list[str] = []
         pagina.on(
             "console", lambda msg: erros_console.append(msg.text) if msg.type == "error" else None
