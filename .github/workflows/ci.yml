@@ -43,6 +43,8 @@ jobs:
         run: python scripts/frescor_check.py
       - name: Contrato de dados da regra
         run: python scripts/contrato_dados.py
+      - name: Inventário de API sem sombra
+        run: python scripts/inventario_api.py
   visual:
     name: visual
     runs-on: ubuntu-latest

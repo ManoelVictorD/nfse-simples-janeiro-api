@@ -46,3 +46,22 @@ button { min-height: var(--alvo); padding: var(--espaco-3) var(--espaco-6); font
 .skip-link:focus { left: 0; background: var(--cartao); padding: var(--espaco-3) var(--espaco-5); }
 :focus-visible { outline: 3px solid var(--secundaria); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none; } }
+
+
+/* Estado carregando com altura reservada, sem salto de layout. */
+.skeleton { min-height: var(--espaco-8); border-radius: var(--raio);
+  background: linear-gradient(90deg, var(--linha), var(--papel), var(--linha)); }
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton { animation: pulso 1.2s ease-in-out infinite alternate; }
+  @keyframes pulso { from { opacity: 0.55; } to { opacity: 1; } }
+}
+/* Cores forçadas do sistema: foco, bordas e estado sem depender da paleta. */
+@media (forced-colors: active) {
+  body { background: Canvas; color: CanvasText; }
+  header, form, #resultado { background: Canvas; color: CanvasText; border-color: CanvasText; }
+  button, select, input { border: medium solid ButtonText; background: ButtonFace; color: ButtonText; }
+  a { color: LinkText; }
+  :focus-visible { outline: medium solid Highlight; outline-offset: 0.15rem; }
+  .skeleton { background: Canvas; border: medium dashed CanvasText; }
+  ::selection { background: Highlight; color: HighlightText; }
+}

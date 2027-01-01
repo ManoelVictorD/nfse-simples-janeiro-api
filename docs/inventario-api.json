@@ -1,0 +1,53 @@
+{
+  "openapi": "/openapi.json",
+  "versao": "1.0.0",
+  "rotas": [
+    {
+      "metodo": "GET",
+      "caminho": "/docs"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/docs/oauth2-redirect"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/healthz"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/openapi.json"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/redoc"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/v1/calendario"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/v1/frescor"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/v1/obrigacao"
+    },
+    {
+      "metodo": "POST",
+      "caminho": "/v1/obrigacao"
+    },
+    {
+      "metodo": "POST",
+      "caminho": "/v1/webhook/assinar"
+    }
+  ],
+  "caminhos_openapi": [
+    "/healthz",
+    "/v1/calendario",
+    "/v1/frescor",
+    "/v1/obrigacao",
+    "/v1/webhook/assinar"
+  ]
+}
